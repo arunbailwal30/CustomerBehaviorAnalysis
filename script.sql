@@ -1,0 +1,21 @@
+CREATE TABLE CUSTOMER(
+customer_id INT PRIMARY KEY,
+age INT , 
+gender VARCHAR(8),
+item_purchased VARCHAR(20),
+ category VARCHAR(20),
+purchase_amount INT,
+location VARCHAR(20),
+size VARCHAR(5),
+color VARCHAR(20),
+season VARCHAR(20),
+review_rating float8,
+subscription_status VARCHAR(5),
+shipping_type VARCHAR(20),
+discount_applied VARCHAR(5),
+previous_purchases INT, 
+payment_method VARCHAR(20),
+frequency_of_purchases VARCHAR(20), 
+age_group VARCHAR(20), 
+purchase_frequency_days FLOAT8
+);
